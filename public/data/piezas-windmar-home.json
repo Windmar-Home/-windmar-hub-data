@@ -1,9 +1,9 @@
 {
   "cuenta": "windmar-home",
-  "capturado": "2026-11-23",
+  "capturado": "2026-11-30",
   "ventana": {
-    "desde": "2026-10-26",
-    "hasta": "2026-11-22",
+    "desde": "2026-11-02",
+    "hasta": "2026-11-29",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
@@ -11,45 +11,9 @@
   "piezas": [
     {
       "red": "Instagram",
-      "fecha": "2026-10-27",
-      "hora": "10:32",
-      "alcance": 778,
-      "interacciones": 23,
-      "tipo": "VIDEO",
-      "texto": "La luz subió otra vez: de 28.57¢ a 33.86¢ el kWh, de octubre a diciembre.\n\nEsa factura la pagas igual. Con ese mismo dinero, tu sistema solar se salda\nen poco más de cinco años — y del año seis en adelante la energía es tuya.\n\nCorre tus números con tu factura en mano: ready.windmar.com\n\nEjemplo con una factura de $350 al mes. Tu número sale de tu factura real."
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-10-27",
-      "hora": "15:31",
-      "alcance": null,
-      "interacciones": 31,
-      "tipo": "video",
-      "texto": "La luz subió otra vez. De 28.57¢ a 33.86¢ el kilovatio hora, de octubre\na diciembre.\n\nEsa factura la vas a pagar igual. La pregunta es a quién.\n\nCon lo que hoy le pagas a la luz, un sistema solar se salda en poco más de\ncinco años. Del año seis en adelante, esa energía es tuya.\n\nNo es un gasto nuevo. Es el mismo dinero, puesto en algo que al final\nes tuyo.\n\nCorre tus números con tu factura en mano: ready.windmar.com\nO llámanos al 787-395-7766. Evaluación gratis, sin compromiso.\n\nEl ejemplo del video usa una factura de $350 al mes. Tu número sale de\ntu factura real."
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-10-28",
-      "hora": "10:31",
-      "alcance": 867,
-      "interacciones": 40,
-      "tipo": "VIDEO",
-      "texto": "Anissa Ortega, nuestra Roofing and Water Ops Manager, lo resume así: el trabajo se hace bien, pero contigo al lado.\n \nSu equipo te acompaña paso a paso — antes, durante y mucho después. Porque tu casa no es un proyecto más, es tu hogar.\n \nSomos más que placas. Estamos contigo.\n \nwindmar.com\n \n#WindMarHome #SomosMásQuePlacas #ContigoPasoAPaso #Roofing #AguaLimpia #PuertoRico #HogarProtegido"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-10-28",
-      "hora": "15:31",
-      "alcance": null,
-      "interacciones": 39,
-      "tipo": "video",
-      "texto": "Anissa Ortega, nuestra Roofing and Water Ops Manager, lo resume así: el trabajo se hace bien, pero contigo al lado.\n \nSu equipo te acompaña paso a paso — antes, durante y mucho después. Porque tu casa no es un proyecto más, es tu hogar.\n \nSomos más que placas. Estamos contigo. windmarOrganico_testimonioanissa_oct28\nBuenas tardes, hay un comentario aquí de anissa me gusto bastante cual pienso que seria bueno documentarlo\nme confirman que piensan Manuel Pales Jaime \"Pichu\" Diaz Caban\n \nCaption: Anissa Ortega, nuestra Roofing and Water Ops Manager, lo resume así: el trabajo se hace bien, pero contigo al lado.\n \nSu equipo te acompaña paso a paso — antes, durante y mucho después. Porque tu casa no es un proyecto más, es tu hogar.\n \nSomos más que placas. Estamos contigo.\n \nwindmar.com\n \n#WindMarHome #SomosMásQuePlacas #ContigoPasoAPaso #Roofing #AguaLimpia #PuertoRico #HogarProtegido\nanissa 2_1.mp4\n .com"
-    },
-    {
-      "red": "Instagram",
       "fecha": "2026-11-04",
       "hora": "10:31",
-      "alcance": 767,
+      "alcance": 775,
       "interacciones": 44,
       "tipo": "VIDEO",
       "texto": "Antes de que llegue la brigada a tu casa, ya hay alguien trabajando en tu proyecto.\n\nÉl es Jesús Pelayo, delineante en nuestro equipo de Diseño. Su trabajo no se ve el día de la instalación, pero es el primer paso para que tu casa quede lista.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde #PuertoRico #EnergiaSolarPR"
@@ -67,8 +31,8 @@
       "red": "Instagram",
       "fecha": "2026-11-04",
       "hora": "11:01",
-      "alcance": 457,
-      "interacciones": 30,
+      "alcance": 464,
+      "interacciones": 32,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Antes de que llegue la brigada, se define hacia dónde mira tu techo, dónde da sombra y a qué hora, cuánto gasta tu casa de verdad y cuántas placas hacen falta. Un sistema no se instala, se diseña primero.\n\nEn WindMar Home te explicamos el diseño antes de empezar, con una evaluación gratis, sin compromiso. Conoce más en windmar.com"
     },
@@ -103,8 +67,8 @@
       "red": "Instagram",
       "fecha": "2026-11-06",
       "hora": "10:30",
-      "alcance": 1723,
-      "interacciones": 120,
+      "alcance": 1730,
+      "interacciones": 121,
       "tipo": "VIDEO",
       "texto": "Detrás de cada proyecto hay alguien que se asegura que no falte nada. Andrés Billoch, VP de Procurement en WindMar Home, nos cuenta cómo trabaja la planificación, y la calidad en los materiales de nuestros productos. La calidad de los materiales hace la diferencia. Pide tu evaluación gratis, sin compromiso, en windmar.com #WindMarHome #EnergiaQueRinde"
     },
@@ -121,8 +85,8 @@
       "red": "Instagram",
       "fecha": "2026-11-09",
       "hora": "10:30",
-      "alcance": 353,
-      "interacciones": 23,
+      "alcance": 363,
+      "interacciones": 25,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Antes de que un equipo llegue a tu techo, alguien ya decidió si merecía estar ahí.\n\nEsto es lo que miramos antes de comprar:\n\n- Quién lo fabrica, y si va a seguir existiendo dentro de diez años.\n- Qué garantía trae y quién la responde cuando hace falta.\n- Cómo aguanta aquí: calor, salitre y temporada de huracanes.\n- Si hay repuestos disponibles.\n\nPor eso no se escoge por catálogo. Cada equipo que instalamos pasó por esa lista primero.\n\n¿Quieres saber qué lleva tu sistema y por qué? Pregúntanos. La evaluación es gratis y sin compromiso: agenda en windmar.com.\n\n#WindMarHome #EnergiaSolar #PuertoRico"
     },
@@ -130,8 +94,8 @@
       "red": "Instagram",
       "fecha": "2026-11-11",
       "hora": "11:00",
-      "alcance": 942,
-      "interacciones": 75,
+      "alcance": 959,
+      "interacciones": 77,
       "tipo": "VIDEO",
       "texto": "Dar el paso hacia la energía solar empieza con entender tus opciones.\n\nEn WindMar Financial, nuestro equipo te acompaña durante el proceso de financiamiento para tu proyecto solar.\n\nConoce más sobre nuestro equipo en este video.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarFinancial #EnergíaSolar #WindMarHome"
     },
@@ -148,8 +112,8 @@
       "red": "Instagram",
       "fecha": "2026-11-13",
       "hora": "10:51",
-      "alcance": 446,
-      "interacciones": 29,
+      "alcance": 475,
+      "interacciones": 31,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Un préstamo y un arrendamiento tienen condiciones diferentes. Entenderlas te ayuda a hacer las preguntas correctas antes de decidir.\n\nHabla con un consultor de WindMar Home para conocer las opciones disponibles.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarHome #EnergíaSolar #Financiamiento"
     },
@@ -158,7 +122,7 @@
       "fecha": "2026-11-13",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 5,
+      "interacciones": 8,
       "tipo": "album",
       "texto": "Un préstamo y un arrendamiento tienen condiciones diferentes. Entenderlas te ayuda a hacer las preguntas correctas antes de decidir.\n\nHabla con un consultor de WindMar Home para conocer las opciones disponibles.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarHome #EnergíaSolar #Financiamiento"
     },
@@ -166,8 +130,8 @@
       "red": "Instagram",
       "fecha": "2026-11-17",
       "hora": "10:30",
-      "alcance": 1143,
-      "interacciones": 66,
+      "alcance": 1198,
+      "interacciones": 68,
       "tipo": "VIDEO",
       "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
     },
@@ -176,7 +140,7 @@
       "fecha": "2026-11-17",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 135,
+      "interacciones": 146,
       "tipo": "video",
       "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
     },
@@ -184,10 +148,28 @@
       "red": "Instagram",
       "fecha": "2026-11-18",
       "hora": "11:59",
-      "alcance": 320,
-      "interacciones": 15,
+      "alcance": 380,
+      "interacciones": 17,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Antes de pensar dónde van las placas, mira lo que hay debajo. Revisar el estado del techo, el sellado y el drenaje es parte de preparar tu hogar para un sistema solar. Si el techo necesita trabajo después de la instalación, podría ser necesario retirar las placas. Escríbenos para orientarte sobre tu techo y tu sistema solar. #WindMarHome #TechoPR #EnergíaSolar #PuertoRico"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-11-23",
+      "hora": "10:31",
+      "alcance": 640,
+      "interacciones": 68,
+      "tipo": "VIDEO",
+      "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-11-23",
+      "hora": "15:30",
+      "alcance": null,
+      "interacciones": 74,
+      "tipo": "video",
+      "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
     }
   ]
 }
