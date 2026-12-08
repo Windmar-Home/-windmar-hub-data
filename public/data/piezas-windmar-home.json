@@ -1,9 +1,9 @@
 {
   "cuenta": "windmar-home",
-  "capturado": "2026-11-30",
+  "capturado": "2026-12-08",
   "ventana": {
-    "desde": "2026-11-02",
-    "hasta": "2026-11-29",
+    "desde": "2026-11-10",
+    "hasta": "2026-12-07",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
@@ -11,90 +11,9 @@
   "piezas": [
     {
       "red": "Instagram",
-      "fecha": "2026-11-04",
-      "hora": "10:31",
-      "alcance": 775,
-      "interacciones": 44,
-      "tipo": "VIDEO",
-      "texto": "Antes de que llegue la brigada a tu casa, ya hay alguien trabajando en tu proyecto.\n\nÉl es Jesús Pelayo, delineante en nuestro equipo de Diseño. Su trabajo no se ve el día de la instalación, pero es el primer paso para que tu casa quede lista.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde #PuertoRico #EnergiaSolarPR"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-04",
-      "hora": "10:58",
-      "alcance": null,
-      "interacciones": 0,
-      "tipo": "album",
-      "texto": "Cuando ves placas en un techo, ya pasó la parte más importante: alguien decidió dónde va cada una y por qué.\n\nAntes de que llegue la brigada, se define hacia dónde mira tu techo, dónde da sombra y a qué hora, cuánto gasta tu casa de verdad y cuántas placas hacen falta. Un sistema no se instala, se diseña primero.\n\nEn WindMar Home te explicamos el diseño antes de empezar, con una evaluación gratis, sin compromiso. Conoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-04",
-      "hora": "11:01",
-      "alcance": 464,
-      "interacciones": 32,
-      "tipo": "CAROUSEL_ALBUM",
-      "texto": "Antes de que llegue la brigada, se define hacia dónde mira tu techo, dónde da sombra y a qué hora, cuánto gasta tu casa de verdad y cuántas placas hacen falta. Un sistema no se instala, se diseña primero.\n\nEn WindMar Home te explicamos el diseño antes de empezar, con una evaluación gratis, sin compromiso. Conoce más en windmar.com"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-04",
-      "hora": "12:30",
-      "alcance": null,
-      "interacciones": 8,
-      "tipo": "album",
-      "texto": "Cuando ves placas en un techo, ya pasó la parte más importante: alguien decidió dónde va cada una y por qué.\n\nAntes de que llegue la brigada, se define hacia dónde mira tu techo, dónde da sombra y a qué hora, cuánto gasta tu casa de verdad y cuántas placas hacen falta. Un sistema no se instala, se diseña primero.\n\nEn WindMar Home te explicamos el diseño antes de empezar, con una evaluación gratis, sin compromiso. Conoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-04",
-      "hora": "15:30",
-      "alcance": null,
-      "interacciones": 33,
-      "tipo": "video",
-      "texto": "Antes de que llegue la brigada a tu casa, ya hay alguien trabajando en tu proyecto.\n\nTe presentamos a Jesús Pelayo, delineante en nuestro equipo de Diseño. Su trabajo no se ve el día de la instalación, pero es el primer paso para que tu casa quede lista: revisa cada detalle del diseño para que el proyecto salga bien planificado y sin sorpresas.\n\nEn WindMar Home somos más que placas: detrás de cada familia hay un equipo que te acompaña paso a paso.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-05",
-      "hora": "12:30",
-      "alcance": null,
-      "interacciones": 12,
-      "tipo": "album",
-      "texto": "Antes de que un equipo llegue a tu techo, alguien ya decidió si merecía estar ahí. La diferencia está en lo que no se ve.\n\nEsto es lo que miramos antes de comprar:\n\nQuién lo fabrica, y si va a seguir existiendo dentro de diez años.\nQué garantía trae y quién la responde cuando hace falta.\nCómo se adapta a nuestro clima: calor, salitre y temporada de huracanes.\nSi hay repuestos disponibles.\nPor eso no se escoge por catálogo. Cada equipo pasa por una rigurosa inspección.\n\n¿Quieres saber qué lleva tu sistema y por qué? Pregúntanos. La evaluación es gratis y sin compromiso: agenda en windmar.com."
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-06",
-      "hora": "10:30",
-      "alcance": 1730,
-      "interacciones": 121,
-      "tipo": "VIDEO",
-      "texto": "Detrás de cada proyecto hay alguien que se asegura que no falte nada. Andrés Billoch, VP de Procurement en WindMar Home, nos cuenta cómo trabaja la planificación, y la calidad en los materiales de nuestros productos. La calidad de los materiales hace la diferencia. Pide tu evaluación gratis, sin compromiso, en windmar.com #WindMarHome #EnergiaQueRinde"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-06",
-      "hora": "15:30",
-      "alcance": null,
-      "interacciones": 104,
-      "tipo": "video",
-      "texto": "Detrás de cada proyecto hay alguien que se asegura que no falte nada. Andrés Billoch, VP de Procurement en WindMar Home, nos cuenta cómo trabaja la planificación, y la calidad en los materiales de nuestros productos. La calidad de los materiales hace la diferencia. Pide tu evaluación gratis, sin compromiso, en windmar.com #WindMarHome #EnergiaQueRinde"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-09",
-      "hora": "10:30",
-      "alcance": 363,
-      "interacciones": 25,
-      "tipo": "CAROUSEL_ALBUM",
-      "texto": "Antes de que un equipo llegue a tu techo, alguien ya decidió si merecía estar ahí.\n\nEsto es lo que miramos antes de comprar:\n\n- Quién lo fabrica, y si va a seguir existiendo dentro de diez años.\n- Qué garantía trae y quién la responde cuando hace falta.\n- Cómo aguanta aquí: calor, salitre y temporada de huracanes.\n- Si hay repuestos disponibles.\n\nPor eso no se escoge por catálogo. Cada equipo que instalamos pasó por esa lista primero.\n\n¿Quieres saber qué lleva tu sistema y por qué? Pregúntanos. La evaluación es gratis y sin compromiso: agenda en windmar.com.\n\n#WindMarHome #EnergiaSolar #PuertoRico"
-    },
-    {
-      "red": "Instagram",
       "fecha": "2026-11-11",
       "hora": "11:00",
-      "alcance": 959,
+      "alcance": 985,
       "interacciones": 77,
       "tipo": "VIDEO",
       "texto": "Dar el paso hacia la energía solar empieza con entender tus opciones.\n\nEn WindMar Financial, nuestro equipo te acompaña durante el proceso de financiamiento para tu proyecto solar.\n\nConoce más sobre nuestro equipo en este video.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarFinancial #EnergíaSolar #WindMarHome"
@@ -104,7 +23,7 @@
       "fecha": "2026-11-11",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 66,
+      "interacciones": 67,
       "tipo": "video",
       "texto": "Dar el paso hacia la energía solar empieza con entender tus opciones.\n\nEn WindMar Financial, nuestro equipo te acompaña durante el proceso de financiamiento para tu proyecto solar.\n\nConoce más sobre nuestro equipo en este video.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarFinancial #EnergíaSolar #WindMarHome"
     },
@@ -112,8 +31,8 @@
       "red": "Instagram",
       "fecha": "2026-11-13",
       "hora": "10:51",
-      "alcance": 475,
-      "interacciones": 31,
+      "alcance": 499,
+      "interacciones": 33,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Un préstamo y un arrendamiento tienen condiciones diferentes. Entenderlas te ayuda a hacer las preguntas correctas antes de decidir.\n\nHabla con un consultor de WindMar Home para conocer las opciones disponibles.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarHome #EnergíaSolar #Financiamiento"
     },
@@ -122,7 +41,7 @@
       "fecha": "2026-11-13",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 8,
+      "interacciones": 10,
       "tipo": "album",
       "texto": "Un préstamo y un arrendamiento tienen condiciones diferentes. Entenderlas te ayuda a hacer las preguntas correctas antes de decidir.\n\nHabla con un consultor de WindMar Home para conocer las opciones disponibles.\n\nTérminos sujetos a aprobación de crédito.\n\n#WindMarHome #EnergíaSolar #Financiamiento"
     },
@@ -130,8 +49,8 @@
       "red": "Instagram",
       "fecha": "2026-11-17",
       "hora": "10:30",
-      "alcance": 1198,
-      "interacciones": 68,
+      "alcance": 1236,
+      "interacciones": 70,
       "tipo": "VIDEO",
       "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
     },
@@ -140,7 +59,7 @@
       "fecha": "2026-11-17",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 146,
+      "interacciones": 148,
       "tipo": "video",
       "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
     },
@@ -148,8 +67,8 @@
       "red": "Instagram",
       "fecha": "2026-11-18",
       "hora": "11:59",
-      "alcance": 380,
-      "interacciones": 17,
+      "alcance": 407,
+      "interacciones": 19,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "Antes de pensar dónde van las placas, mira lo que hay debajo. Revisar el estado del techo, el sellado y el drenaje es parte de preparar tu hogar para un sistema solar. Si el techo necesita trabajo después de la instalación, podría ser necesario retirar las placas. Escríbenos para orientarte sobre tu techo y tu sistema solar. #WindMarHome #TechoPR #EnergíaSolar #PuertoRico"
     },
@@ -157,7 +76,7 @@
       "red": "Instagram",
       "fecha": "2026-11-23",
       "hora": "10:31",
-      "alcance": 640,
+      "alcance": 686,
       "interacciones": 68,
       "tipo": "VIDEO",
       "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
@@ -167,9 +86,36 @@
       "fecha": "2026-11-23",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 74,
+      "interacciones": 77,
       "tipo": "video",
       "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-02",
+      "hora": "10:29",
+      "alcance": 2734,
+      "interacciones": 105,
+      "tipo": "VIDEO",
+      "texto": "Esta temporada lo que más vale no lo encontrarás debajo del árbol; estará en la mesa, en las risas y en esos seres queridos que están contigo paso a paso. 🎄🤍\nWindMar Home, Contigo SIEMPRE!"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-02",
+      "hora": "15:30",
+      "alcance": null,
+      "interacciones": 49,
+      "tipo": "video",
+      "texto": "Esta temporada lo que más vale no lo encontrarás debajo del árbol; estará en la mesa, en las risas y en esos seres queridos que están contigo paso a paso. 🎄🤍\nWindMar Home, Contigo SIEMPRE!"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-04",
+      "hora": "10:27",
+      "alcance": 9310,
+      "interacciones": 401,
+      "tipo": "VIDEO",
+      "texto": "Esta época nos recuerda lo afortunados que somos de tener a nuestros seres queridos cerca. 💛 Llámalos, abrázalos y dales las gracias.\nY nosotros aprovechamos para darte las gracias a ti, por ser parte de nuestra familia. ¡Felices fiestas!"
     }
   ]
 }

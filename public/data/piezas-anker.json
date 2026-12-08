@@ -1,32 +1,14 @@
 {
   "cuenta": "anker",
-  "capturado": "2026-11-30",
+  "capturado": "2026-12-08",
   "ventana": {
-    "desde": "2026-11-02",
-    "hasta": "2026-11-29",
+    "desde": "2026-11-10",
+    "hasta": "2026-12-07",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
   "nota_hora": "`fecha` y `hora` van en hora de PUERTO RICO (AST, UTC-4). Meta las da en UTC y aquí se convierten. OJO: los archivos capturados ANTES del 3 de noviembre de 2026 traen la hora en UTC, porque se cortaba el huso al guardarla — ahí hay que restar 4 horas para leerlas.",
   "piezas": [
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-06",
-      "hora": "19:05",
-      "alcance": null,
-      "interacciones": 1,
-      "tipo": "video",
-      "texto": "¿Y si el próximo apagón ni lo notas?\n \nCon Anker SOLIX, tu casa sigue encendida.\n \nEscríbenos por Messenger.\n \n#AnkerSOLIX #PuertoRico #Apagón #BateríaSolar #AnkerSOLIXPR"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-06",
-      "hora": "19:06",
-      "alcance": 347,
-      "interacciones": 25,
-      "tipo": "VIDEO",
-      "texto": "¿Y si el próximo apagón ni lo notas?\n \nCon Anker SOLIX, tu casa sigue encendida.\n \nComenta ANKER y te contamos cómo.\n \n#AnkerSOLIX #PuertoRico #Apagón #BateríaSolar #AnkerSOLIXPR"
-    },
     {
       "red": "Facebook",
       "fecha": "2026-11-11",
@@ -40,7 +22,7 @@
       "red": "Instagram",
       "fecha": "2026-11-11",
       "hora": "19:00",
-      "alcance": 503,
+      "alcance": 504,
       "interacciones": 34,
       "tipo": "VIDEO",
       "texto": "Se fue la luz. Que no empiece el ruido.\n\nCon Anker SOLIX tienes respaldo de energía para tu hogar, sin gasolina, sin humo y sin el ruido de una planta.\n\nEscríbenos APAGÓN por mensaje y conoce más.\n\n#ankersolix  ##energiaderespaldo  #puertorico"
@@ -58,7 +40,7 @@
       "red": "Instagram",
       "fecha": "2026-11-13",
       "hora": "19:01",
-      "alcance": 572,
+      "alcance": 576,
       "interacciones": 36,
       "tipo": "VIDEO",
       "texto": "¿Necesitas más energía? \n\nAnker SOLIX E10 crece contigo. Amplía tu batería según tus necesidades. \n\nLlama al 787-395-7766.\n\n#ankersolix  #AnkerSOLIXE10  #energiaderespaldo  #puertorico"
@@ -76,8 +58,8 @@
       "red": "Instagram",
       "fecha": "2026-11-20",
       "hora": "19:00",
-      "alcance": 89,
-      "interacciones": 8,
+      "alcance": 91,
+      "interacciones": 9,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "¿Qué te gustaría mantener encendido en casa?\n\nEmpieza por tus prioridades y conoce Anker SOLIX E10 como opción de respaldo para tu hogar.\n\n#ankersolix  #ankersolixe10  #energiaderespaldo  #puertorico"
     },
@@ -94,7 +76,7 @@
       "red": "Instagram",
       "fecha": "2026-11-25",
       "hora": "19:00",
-      "alcance": 113,
+      "alcance": 116,
       "interacciones": 11,
       "tipo": "CAROUSEL_ALBUM",
       "texto": "La tranquilidad empieza con un plan para lo que más importa en tu hogar.\n\nConoce Anker SOLIX E10 y explora una alternativa de energía de respaldo para tu casa.\n\n#ankersolix  #ankersolixe10  #energiaderespaldo  #puertorico"
@@ -112,10 +94,46 @@
       "red": "Instagram",
       "fecha": "2026-11-26",
       "hora": "10:01",
-      "alcance": 176,
+      "alcance": 178,
       "interacciones": 16,
       "tipo": "VIDEO",
       "texto": "La familia viene en camino, la mesa está casi lista y el pernil y el pavo esperan en la nevera.\n\nHoy damos gracias por esos momentos que compartimos en casa. Con Anker SOLIX E10, tienes una opción de respaldo para tu hogar.\n\n¡Feliz Día de Acción de Gracias!\n\n¿Qué no puede faltar en tu mesa?\n\n#AnkerSOLIX  #acciondegracias  #puertorico"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-11-30",
+      "hora": "12:30",
+      "alcance": null,
+      "interacciones": 1,
+      "tipo": "video",
+      "texto": "Se fue la luz en la cuadra. Que la parranda no pare.\n\nConoce Anker SOLIX E10, respaldo para tu hogar. Etiqueta a tu parrandero favorito.\n\n#AnkerSOLIX  #laparrandanopara"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-11-30",
+      "hora": "12:31",
+      "alcance": 84,
+      "interacciones": 10,
+      "tipo": "VIDEO",
+      "texto": "Se fue la luz en la cuadra. Que la parranda no pare.\n\nConoce Anker SOLIX E10, respaldo para tu hogar. Etiqueta a tu parrandero favorito.\n\n#AnkerSOLIX  #laparrandanopara"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "alcance": null,
+      "interacciones": 4,
+      "tipo": "video",
+      "texto": "¿Hay luz allá? Titi ya tiene un plan.\n\nConoce Anker SOLIX E10, respaldo para tu hogar. Etiqueta a Titi que siempre reúne a la familia.\n\n#ankersolix  #ankersolixpr"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-02",
+      "hora": "19:01",
+      "alcance": 56,
+      "interacciones": 5,
+      "tipo": "VIDEO",
+      "texto": "¿Hay luz allá? Titi ya tiene un plan.\n\nConoce Anker SOLIX E10, respaldo para tu hogar. Etiqueta a Titi que siempre reúne a la familia.\n\n#ankersolix  #ankersolixpr"
     }
   ]
 }
