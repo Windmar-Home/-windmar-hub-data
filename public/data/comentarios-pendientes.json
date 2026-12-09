@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-09T13:37:37.229687+00:00",
- "total": 86,
+ "actualizado": "2026-12-09T19:35:54.738692+00:00",
+ "total": 87,
  "comentarios": [
   {
    "id": "18120245155690107",
@@ -210,28 +210,6 @@
    "sin_texto": false,
    "cuando": "2026-09-09T18:46:17+0000",
    "post": "https://www.instagram.com/reel/DdEgY-0Bqq7/",
-   "senales": []
-  },
-  {
-   "id": "18116143286008760",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@michellytito",
-   "texto": "🔥 Los mejores @windmarhome 👏",
-   "sin_texto": false,
-   "cuando": "2026-10-09T00:20:33+0000",
-   "post": "https://www.instagram.com/reel/DePUGqaDZVQ/",
-   "senales": []
-  },
-  {
-   "id": "17963079879239475",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@pacifique",
-   "texto": "Somos ejemplo de tener un proposito y compromiso con nuestra isla #TeamWindmar",
-   "sin_texto": false,
-   "cuando": "2026-10-11T10:38:05+0000",
-   "post": "https://www.instagram.com/reel/DePUGqaDZVQ/",
    "senales": []
   },
   {
@@ -947,6 +925,39 @@
    "sin_texto": false,
    "cuando": "2026-12-09T09:55:44+0000",
    "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
+   "senales": []
+  },
+  {
+   "id": "18080921516729306",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@papasada24",
+   "texto": "Que DIOS los cubra siempre. Mil bendiciones y felicidades para todos. NINO UN ABRAZO SUPER GIGANTE",
+   "sin_texto": false,
+   "cuando": "2026-12-09T14:58:35+0000",
+   "post": "https://www.instagram.com/reel/DguzEMSmZfF/",
+   "senales": []
+  },
+  {
+   "id": "18142408558711147",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@msgettrick",
+   "texto": "🔥🔥🔥🔥",
+   "sin_texto": false,
+   "cuando": "2026-12-09T15:20:02+0000",
+   "post": "https://www.instagram.com/reel/DguzEMSmZfF/",
+   "senales": []
+  },
+  {
+   "id": "18063062630801925",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@a_gonz19",
+   "texto": "La carne molida no falta en la casa de @alexandrafuentes 🤣",
+   "sin_texto": false,
+   "cuando": "2026-12-09T16:10:44+0000",
+   "post": "https://www.instagram.com/reel/DguzEMSmZfF/",
    "senales": []
   }
  ]
