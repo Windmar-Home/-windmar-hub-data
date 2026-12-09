@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-09T00:56:01.741315+00:00",
- "total": 84,
+ "actualizado": "2026-12-09T13:37:37.229687+00:00",
+ "total": 86,
  "comentarios": [
   {
    "id": "18120245155690107",
@@ -924,6 +924,28 @@
    "texto": "Carne molida otra vez!! 😂😂😂",
    "sin_texto": false,
    "cuando": "2026-12-08T14:23:49+0000",
+   "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
+   "senales": []
+  },
+  {
+   "id": "18116554421612232",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@franciscocastro922",
+   "texto": "Nnnnnnoooo😢",
+   "sin_texto": false,
+   "cuando": "2026-12-09T04:22:58+0000",
+   "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
+   "senales": []
+  },
+  {
+   "id": "17940928623407363",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@ciscology777",
+   "texto": "El campeon eee Tito e campeon si señor claro q siii eeeee de Cupey de Cupey #1 ☝🏻",
+   "sin_texto": false,
+   "cuando": "2026-12-09T09:55:44+0000",
    "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
    "senales": []
   }
