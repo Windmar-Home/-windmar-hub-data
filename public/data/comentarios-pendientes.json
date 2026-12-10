@@ -1,19 +1,8 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-10T13:37:50.403663+00:00",
+ "actualizado": "2026-12-10T19:35:35.766972+00:00",
  "total": 90,
  "comentarios": [
-  {
-   "id": "18120245155690107",
-   "cuenta": "windmar-home-fl",
-   "ig_user": "@windmarhomefl",
-   "de": "@entrenadorakaren",
-   "texto": "👏👏👏",
-   "sin_texto": false,
-   "cuando": "2026-06-26T17:45:41+0000",
-   "post": "https://www.instagram.com/reel/DaDkFNvPsvp/",
-   "senales": []
-  },
   {
    "id": "18112658368941802",
    "cuenta": "windmar-home-fl",
@@ -990,6 +979,17 @@
    "texto": "A eso le falto sazon",
    "sin_texto": false,
    "cuando": "2026-12-09T20:39:54+0000",
+   "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
+   "senales": []
+  },
+  {
+   "id": "17921304933262727",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@martinez.otilio1956",
+   "texto": "Felicidaded",
+   "sin_texto": false,
+   "cuando": "2026-12-10T17:41:33+0000",
    "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
    "senales": []
   }
