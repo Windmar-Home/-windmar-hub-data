@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-11T13:37:48.733889+00:00",
- "total": 91,
+ "actualizado": "2026-12-11T19:35:17.763076+00:00",
+ "total": 90,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -957,17 +957,6 @@
    "texto": "Y esas  ollas que lindas!",
    "sin_texto": false,
    "cuando": "2026-12-09T19:49:10+0000",
-   "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
-   "senales": []
-  },
-  {
-   "id": "18144793588623298",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@wandavelez707",
-   "texto": "La peor compañía",
-   "sin_texto": false,
-   "cuando": "2026-12-09T20:31:59+0000",
    "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
    "senales": []
   },
