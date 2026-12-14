@@ -1,41 +1,14 @@
 {
   "cuenta": "windmar-home-fl",
-  "capturado": "2026-12-08",
+  "capturado": "2026-12-14",
   "ventana": {
-    "desde": "2026-11-10",
-    "hasta": "2026-12-07",
+    "desde": "2026-11-16",
+    "hasta": "2026-12-13",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
   "nota_hora": "`fecha` y `hora` van en hora de PUERTO RICO (AST, UTC-4). Meta las da en UTC y aquí se convierten. OJO: los archivos capturados ANTES del 3 de noviembre de 2026 traen la hora en UTC, porque se cortaba el huso al guardarla — ahí hay que restar 4 horas para leerlas.",
   "piezas": [
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-09",
-      "hora": "18:30",
-      "alcance": null,
-      "interacciones": 4,
-      "tipo": "video",
-      "texto": "“Todo lo que dicen, lo cumplen.”\n\nTecho y energía solar para tu hogar, con la confianza de quienes ya lo vivieron.\n\nEscríbenos y conoce tus opciones.\n\n#WindMarHome  #energiasolar  #roofing"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-13",
-      "hora": "18:30",
-      "alcance": null,
-      "interacciones": 3,
-      "tipo": "video",
-      "texto": "¿Y si el sol de Florida pagara tu factura de luz?\n\nHoy pagas 26 centavos por kWh. Con paneles solares puedes ahorrar entre un 10% y un 50%.\n\nAgenda tu evaluación solar\n\n#WindMarHome  #solarflorida  #PanelesSolares"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-13",
-      "hora": "18:31",
-      "alcance": 300,
-      "interacciones": 27,
-      "tipo": "VIDEO",
-      "texto": "¿Y si el sol de Florida pagara tu factura de luz?\n\nHoy pagas 26 centavos por kWh. Con paneles solares puedes ahorrar entre un 10% y un 50%.\n\nAgenda tu evaluación solar.\n\n#windmarhome  #solarflorida  #panelessolares"
-    },
     {
       "red": "Facebook",
       "fecha": "2026-11-26",
@@ -49,7 +22,7 @@
       "red": "Instagram",
       "fecha": "2026-11-26",
       "hora": "18:31",
-      "alcance": 40,
+      "alcance": 43,
       "interacciones": 5,
       "tipo": "VIDEO",
       "texto": "The moments around your table are worth celebrating.\n\nThis Thanksgiving, let the Florida sun help power the home where you gather.\n\nMessage us to request your free solar evaluation.\n\n#windmarhome  #floridasolar  #thanksgiving"
@@ -58,8 +31,8 @@
       "red": "Instagram",
       "fecha": "2026-12-02",
       "hora": "12:31",
-      "alcance": 55,
-      "interacciones": 8,
+      "alcance": 61,
+      "interacciones": 9,
       "tipo": "VIDEO",
       "texto": "¿Sabes qué estás pagando en tu factura de luz?\n\nLa energía solar puede reducir los kilovatios que compras, aunque algunos cargos permanecen.\n\nEnvíanos un mensaje con la palabra “BILL” y descubre cómo funciona para tu hogar.\n\n#WindMarHome  #floridasolar"
     },
@@ -71,6 +44,24 @@
       "interacciones": 3,
       "tipo": "video",
       "texto": "¿Sabes qué estás pagando en tu factura de luz?\n\nLa energía solar puede reducir los kilovatios que compras, aunque algunos cargos permanecen.\n\nEnvíanos un mensaje con la palabra “BILL” y descubre cómo funciona para tu hogar.\n\n#WindMarHome  #floridasolar"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-10",
+      "hora": "12:31",
+      "alcance": 329,
+      "interacciones": 26,
+      "tipo": "VIDEO",
+      "texto": "La preparación también es parte de tu respaldo.\n\nNuestro equipo sigue capacitándose con Tesla Energy para llevar energía a tu hogar.\n\nEscríbenos y conoce tus opciones.\n\n#windmarhome  #teslaenergy  #energiasolar  ##respaldoenergético"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-10",
+      "hora": "18:00",
+      "alcance": null,
+      "interacciones": 11,
+      "tipo": "video",
+      "texto": "Detrás de cada sistema hay un equipo que sigue preparándose.\n\nEn WindMar Home continuamos capacitándonos con Tesla Energy para ofrecerte soluciones de energía para tu hogar.\n\nEscríbenos para conocer más.\n\n#WindMarHome  #teslaenergy  #energiasolar  #RespaldoEnergetico"
     }
   ]
 }
