@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-15T13:37:26.489141+00:00",
- "total": 93,
+ "actualizado": "2026-12-15T19:35:49.736692+00:00",
+ "total": 95,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -1016,14 +1016,36 @@
    "senales": []
   },
   {
-   "id": "18186343906430360",
+   "id": "18222474640359949",
    "cuenta": "windmar-home",
    "ig_user": "@windmarhome",
-   "de": "@lindaishi",
-   "texto": "Me interesa una evaluación gratuita.",
+   "de": "@paomarelle",
+   "texto": "👏👏👏",
    "sin_texto": false,
-   "cuando": "2026-12-14T19:54:42+0000",
-   "post": "https://www.instagram.com/p/DeXMuA5iZtN/",
+   "cuando": "2026-12-15T14:51:22+0000",
+   "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
+   "senales": []
+  },
+  {
+   "id": "17880721692582758",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@yaraa024",
+   "texto": "La mejor del mundooooooo!!!!",
+   "sin_texto": false,
+   "cuando": "2026-12-15T16:44:28+0000",
+   "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
+   "senales": []
+  },
+  {
+   "id": "18123281456076959",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@w_claudio_by_windmar_home_",
+   "texto": "Super agradecida siempre por tu ayuda Genesis gracias 🙏🏻 por todo lo que haces por nosotros.\nYo soy Windmar pa’ que tú lo sepas!",
+   "sin_texto": false,
+   "cuando": "2026-12-15T18:09:01+0000",
+   "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
    "senales": []
   }
  ]
