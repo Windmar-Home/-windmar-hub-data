@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-16T13:34:07.425937+00:00",
- "total": 97,
+ "actualizado": "2026-12-16T19:36:33.617756+00:00",
+ "total": 96,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -77,17 +77,6 @@
    "texto": "🔥🔥🔥let's gooooo",
    "sin_texto": false,
    "cuando": "2026-08-13T21:40:26+0000",
-   "post": "https://www.instagram.com/reel/Db_h1M3PVdE/",
-   "senales": []
-  },
-  {
-   "id": "18214068313343286",
-   "cuenta": "windmar-home-fl",
-   "ig_user": "@windmarhomefl",
-   "de": "@official.mychaelzepeda",
-   "texto": "🔥🔥🔥",
-   "sin_texto": false,
-   "cuando": "2026-08-13T21:50:29+0000",
    "post": "https://www.instagram.com/reel/Db_h1M3PVdE/",
    "senales": []
   },
