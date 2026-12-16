@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-15T19:35:49.736692+00:00",
- "total": 95,
+ "actualizado": "2026-12-16T13:34:07.425937+00:00",
+ "total": 97,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -1045,6 +1045,28 @@
    "texto": "Super agradecida siempre por tu ayuda Genesis gracias 🙏🏻 por todo lo que haces por nosotros.\nYo soy Windmar pa’ que tú lo sepas!",
    "sin_texto": false,
    "cuando": "2026-12-15T18:09:01+0000",
+   "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
+   "senales": []
+  },
+  {
+   "id": "18405693916206192",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@cabresuki",
+   "texto": "La mejor!!!!! 💪🏻💪🏻💪🏻",
+   "sin_texto": false,
+   "cuando": "2026-12-16T00:15:03+0000",
+   "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
+   "senales": []
+  },
+  {
+   "id": "18366730168221307",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@yivianac",
+   "texto": "La más linda del 🌎 gracias por estar🙌",
+   "sin_texto": false,
+   "cuando": "2026-12-16T13:03:49+0000",
    "post": "https://www.instagram.com/reel/Dg-P2PFgJpb/",
    "senales": []
   }
