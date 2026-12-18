@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-18T13:34:30.859012+00:00",
- "total": 100,
+ "actualizado": "2026-12-18T19:34:14.945867+00:00",
+ "total": 94,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -202,61 +202,6 @@
    "senales": []
   },
   {
-   "id": "18116202560045200",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@a1256.a89",
-   "texto": "Gracias gracias por ayudarnos tanto a toda la fuerza de ventas, eres excelente empleada y compañera.",
-   "sin_texto": false,
-   "cuando": "2026-10-13T14:45:14+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
-   "senales": []
-  },
-  {
-   "id": "17953045683270246",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@kare_lola",
-   "texto": "Anissa es tu mano aliada en tu proceso con Windmar! Te dará todas las opciones para ayudar a tu familia 🤍",
-   "sin_texto": false,
-   "cuando": "2026-10-13T14:49:41+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
-   "senales": []
-  },
-  {
-   "id": "18123382243903654",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@cesarinac",
-   "texto": "Anissa es la mejor!!!",
-   "sin_texto": false,
-   "cuando": "2026-10-13T18:22:57+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
-   "senales": []
-  },
-  {
-   "id": "18093287864263808",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@amarieyo._",
-   "texto": "❤️❤️❤️",
-   "sin_texto": false,
-   "cuando": "2026-10-13T18:32:05+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
-   "senales": []
-  },
-  {
-   "id": "18107672854948437",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@dracari0n",
-   "texto": "La major👏👏🔥",
-   "sin_texto": false,
-   "cuando": "2026-10-14T05:16:21+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
-   "senales": []
-  },
-  {
    "id": "18119454400766951",
    "cuenta": "windmar-home",
    "ig_user": "@windmarhome",
@@ -276,17 +221,6 @@
    "sin_texto": false,
    "cuando": "2026-10-14T21:10:17+0000",
    "post": "https://www.instagram.com/reel/DeenMjJjkk1/",
-   "senales": []
-  },
-  {
-   "id": "18122474374932439",
-   "cuenta": "windmar-home",
-   "ig_user": "@windmarhome",
-   "de": "@andro_731",
-   "texto": "The best of the best!!! Mi asistente, mi amiga mi mano derecha eh izquierda 😂🔥🔥🔥",
-   "sin_texto": false,
-   "cuando": "2026-10-15T02:33:25+0000",
-   "post": "https://www.instagram.com/reel/DecBy0QjG58/",
    "senales": []
   },
   {
