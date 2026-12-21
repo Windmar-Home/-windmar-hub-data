@@ -1,7 +1,7 @@
 {
  "_lee_esto_primero": "Comentarios de Instagram SIN respuesta de la marca, de las dos cuentas. Se reescribe entero en cada corrida del barrido. Si un comentario esta aqui, esta pendiente: no mires ningun otro registro para decidirlo. Que hacer con cada uno lo dice la skill responder-comentarios-redes.",
- "actualizado": "2026-12-18T19:34:14.945867+00:00",
- "total": 94,
+ "actualizado": "2026-12-21T13:34:36.995072+00:00",
+ "total": 95,
  "comentarios": [
   {
    "id": "18112658368941802",
@@ -1035,6 +1035,17 @@
    "sin_texto": false,
    "cuando": "2026-12-17T22:15:58+0000",
    "post": "https://www.instagram.com/reel/Dgh6sHrHJu_/",
+   "senales": []
+  },
+  {
+   "id": "18089916959325228",
+   "cuenta": "windmar-home",
+   "ig_user": "@windmarhome",
+   "de": "@juliomangual",
+   "texto": "🔥🔥🔥",
+   "sin_texto": false,
+   "cuando": "2026-12-19T02:31:17+0000",
+   "post": "https://www.instagram.com/reel/DhF-NP5nuiu/",
    "senales": []
   }
  ]
