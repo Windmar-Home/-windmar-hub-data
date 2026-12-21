@@ -1,9 +1,9 @@
 {
   "cuenta": "windmar-home-fl",
-  "capturado": "2026-12-14",
+  "capturado": "2026-12-21",
   "ventana": {
-    "desde": "2026-11-16",
-    "hasta": "2026-12-13",
+    "desde": "2026-11-23",
+    "hasta": "2026-12-20",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
@@ -31,7 +31,7 @@
       "red": "Instagram",
       "fecha": "2026-12-02",
       "hora": "12:31",
-      "alcance": 61,
+      "alcance": 64,
       "interacciones": 9,
       "tipo": "VIDEO",
       "texto": "¿Sabes qué estás pagando en tu factura de luz?\n\nLa energía solar puede reducir los kilovatios que compras, aunque algunos cargos permanecen.\n\nEnvíanos un mensaje con la palabra “BILL” y descubre cómo funciona para tu hogar.\n\n#WindMarHome  #floridasolar"
@@ -49,8 +49,8 @@
       "red": "Instagram",
       "fecha": "2026-12-10",
       "hora": "12:31",
-      "alcance": 329,
-      "interacciones": 26,
+      "alcance": 348,
+      "interacciones": 29,
       "tipo": "VIDEO",
       "texto": "La preparación también es parte de tu respaldo.\n\nNuestro equipo sigue capacitándose con Tesla Energy para llevar energía a tu hogar.\n\nEscríbenos y conoce tus opciones.\n\n#windmarhome  #teslaenergy  #energiasolar  ##respaldoenergético"
     },
@@ -59,7 +59,7 @@
       "fecha": "2026-12-10",
       "hora": "18:00",
       "alcance": null,
-      "interacciones": 11,
+      "interacciones": 12,
       "tipo": "video",
       "texto": "Detrás de cada sistema hay un equipo que sigue preparándose.\n\nEn WindMar Home continuamos capacitándonos con Tesla Energy para ofrecerte soluciones de energía para tu hogar.\n\nEscríbenos para conocer más.\n\n#WindMarHome  #teslaenergy  #energiasolar  #RespaldoEnergetico"
     }

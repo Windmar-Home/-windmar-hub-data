@@ -1,9 +1,9 @@
 {
   "cuenta": "windmar-home",
-  "capturado": "2026-12-14",
+  "capturado": "2026-12-21",
   "ventana": {
-    "desde": "2026-11-16",
-    "hasta": "2026-12-13",
+    "desde": "2026-11-23",
+    "hasta": "2026-12-20",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
@@ -11,36 +11,9 @@
   "piezas": [
     {
       "red": "Instagram",
-      "fecha": "2026-11-17",
-      "hora": "10:30",
-      "alcance": 1253,
-      "interacciones": 70,
-      "tipo": "VIDEO",
-      "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
-    },
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-17",
-      "hora": "15:30",
-      "alcance": null,
-      "interacciones": 149,
-      "tipo": "video",
-      "texto": "De tocar puertas a acompañar a nuestros clientes paso a paso.\n\nJosé Alicea, VP de Ventas de WindMar Home, nos habla de la importancia de escuchar, orientar y estar presentes durante el proceso.\n\nConoce su historia en el video.\n\n#WindMarHome #SomosMásQuePlacas"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-18",
-      "hora": "11:59",
-      "alcance": 420,
-      "interacciones": 19,
-      "tipo": "CAROUSEL_ALBUM",
-      "texto": "Antes de pensar dónde van las placas, mira lo que hay debajo. Revisar el estado del techo, el sellado y el drenaje es parte de preparar tu hogar para un sistema solar. Si el techo necesita trabajo después de la instalación, podría ser necesario retirar las placas. Escríbenos para orientarte sobre tu techo y tu sistema solar. #WindMarHome #TechoPR #EnergíaSolar #PuertoRico"
-    },
-    {
-      "red": "Instagram",
       "fecha": "2026-11-23",
       "hora": "10:31",
-      "alcance": 707,
+      "alcance": 720,
       "interacciones": 68,
       "tipo": "VIDEO",
       "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
@@ -50,7 +23,7 @@
       "fecha": "2026-11-23",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 80,
+      "interacciones": 81,
       "tipo": "video",
       "texto": "Detrás de cada instalación hay personas trabajando en equipo.\n\nFranco Álvarez, vicepresidente de Recursos Humanos de WindMar Home, nos cuenta cómo apoyar a nuestra gente también se refleja en el servicio que recibes.\n\nEn WindMar Home somos más que placas.\n\nConoce más en windmar.com\n\n#WindMarHome #EnergiaQueRinde"
     },
@@ -58,7 +31,7 @@
       "red": "Instagram",
       "fecha": "2026-12-02",
       "hora": "10:29",
-      "alcance": 2855,
+      "alcance": 2900,
       "interacciones": 109,
       "tipo": "VIDEO",
       "texto": "Esta temporada lo que más vale no lo encontrarás debajo del árbol; estará en la mesa, en las risas y en esos seres queridos que están contigo paso a paso. 🎄🤍\nWindMar Home, Contigo SIEMPRE!"
@@ -68,7 +41,7 @@
       "fecha": "2026-12-02",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 63,
+      "interacciones": 67,
       "tipo": "video",
       "texto": "Esta temporada lo que más vale no lo encontrarás debajo del árbol; estará en la mesa, en las risas y en esos seres queridos que están contigo paso a paso. 🎄🤍\nWindMar Home, Contigo SIEMPRE!"
     },
@@ -76,8 +49,8 @@
       "red": "Instagram",
       "fecha": "2026-12-04",
       "hora": "10:27",
-      "alcance": 39215,
-      "interacciones": 1119,
+      "alcance": 42905,
+      "interacciones": 1206,
       "tipo": "VIDEO",
       "texto": "Esta época nos recuerda lo afortunados que somos de tener a nuestros seres queridos cerca. 💛 Llámalos, abrázalos y dales las gracias.\nY nosotros aprovechamos para darte las gracias a ti, por ser parte de nuestra familia. ¡Felices fiestas!"
     },
@@ -85,8 +58,8 @@
       "red": "Instagram",
       "fecha": "2026-12-09",
       "hora": "10:31",
-      "alcance": 3948,
-      "interacciones": 170,
+      "alcance": 4046,
+      "interacciones": 175,
       "tipo": "VIDEO",
       "texto": "Hay gente que aparece cuando todo va bien, hay otros que se quedan.\nEn WindMar Home el trabajo no termina cuando se instala, terminar sería irnos, y nosotros nos quedamos: el equipo que devuelve la llamada, que contesta cuando hace falta.\nwindmar.com | Contigo SIEMPRE."
     },
@@ -95,9 +68,81 @@
       "fecha": "2026-12-09",
       "hora": "15:30",
       "alcance": null,
-      "interacciones": 68,
+      "interacciones": 76,
       "tipo": "video",
       "texto": "Hay gente que aparece cuando todo va bien, hay otros que se quedan.\nEn WindMar Home el trabajo no termina cuando se instala, terminar sería irnos, y nosotros nos quedamos: el equipo que devuelve la llamada, que contesta cuando hace falta.\nContigo en el camino entero.\nwindmar.com | Contigo SIEMPRE."
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-14",
+      "hora": "10:31",
+      "alcance": 750,
+      "interacciones": 34,
+      "tipo": "VIDEO",
+      "texto": "Tu techo merece atención desde el primer paso.\n\nConoce a Elliot Rodríguez, de nuestro equipo de Roofing, y el trabajo que hacemos para cuidar tu techo.\n\nMira el video para conocer más.\n\n#WindMarHome  #somosmásqueplaca"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-14",
+      "hora": "15:30",
+      "alcance": null,
+      "interacciones": 31,
+      "tipo": "video",
+      "texto": "Tu techo merece atención desde el primer paso.\n\nConoce a Elliot Rodríguez, de nuestro equipo de Roofing, y el trabajo que hacemos para cuidar tu techo.\n\nMira el video para conocer más.\n\n#WindMarHome  #somosmásqueplaca"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-15",
+      "hora": "10:31",
+      "alcance": 654,
+      "interacciones": 78,
+      "tipo": "VIDEO",
+      "texto": "Detrás de una buena orientación hay preparación. Conoce el Career Opportunities Center, el espacio donde el equipo se prepara para acompañar a los clientes paso a paso. Mira el recorrido en el video. #WindMarHome #SomosMásQuePlacas"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-15",
+      "hora": "15:30",
+      "alcance": null,
+      "interacciones": 256,
+      "tipo": "video",
+      "texto": "Detrás de una buena orientación hay preparación. Conoce el Career Opportunities Center, el espacio donde el equipo se prepara para acompañar a los clientes paso a paso. Mira el recorrido en el video. #WindMarHome #SomosMásQuePlacas"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-17",
+      "hora": "10:51",
+      "alcance": 589,
+      "interacciones": 33,
+      "tipo": "VIDEO",
+      "texto": "Cada oficina tiene personas e historias que vale la pena conocer.\n\nJessica nos comparte cómo vive su trabajo en Mayagüez y lo que aprende junto a su equipo.\n\nConócela en el video.\n\n#WindMarHome #SomosMásQuePlacas"
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-17",
+      "hora": "15:31",
+      "alcance": null,
+      "interacciones": 485,
+      "tipo": "video",
+      "texto": "Cada oficina tiene personas e historias que vale la pena conocer.\n\nJessica nos comparte cómo vive su trabajo en Mayagüez y lo que aprende junto a su equipo.\n\nConócela en el video.\n\n#WindMarHome #SomosMásQuePlacas"
+    },
+    {
+      "red": "Instagram",
+      "fecha": "2026-12-18",
+      "hora": "10:30",
+      "alcance": 484,
+      "interacciones": 32,
+      "tipo": "VIDEO",
+      "texto": ""
+    },
+    {
+      "red": "Facebook",
+      "fecha": "2026-12-18",
+      "hora": "15:30",
+      "alcance": null,
+      "interacciones": 27,
+      "tipo": "video",
+      "texto": "En quince segundos: qué hace cada parte de tu sistema.\n\nLa placa capta el sol. El inversor convierte esa energía en la\nque usa tu casa. Lo que sobra va a la batería o a la red.\n\nEscríbenos para más información.\n\n#PlacasSolares #EnergiaSolar #PuertoRico #SolarTecnico #WindMarHome"
     }
   ]
 }

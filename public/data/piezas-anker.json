@@ -1,32 +1,14 @@
 {
   "cuenta": "anker",
-  "capturado": "2026-12-14",
+  "capturado": "2026-12-21",
   "ventana": {
-    "desde": "2026-11-16",
-    "hasta": "2026-12-13",
+    "desde": "2026-11-23",
+    "hasta": "2026-12-20",
     "dias": 28
   },
   "nota_alcance": "Facebook NO trae alcance por pieza: Meta retiró post_impressions. Donde dice null es eso, no un cero.",
   "nota_hora": "`fecha` y `hora` van en hora de PUERTO RICO (AST, UTC-4). Meta las da en UTC y aquí se convierten. OJO: los archivos capturados ANTES del 3 de noviembre de 2026 traen la hora en UTC, porque se cortaba el huso al guardarla — ahí hay que restar 4 horas para leerlas.",
   "piezas": [
-    {
-      "red": "Facebook",
-      "fecha": "2026-11-20",
-      "hora": "19:00",
-      "alcance": null,
-      "interacciones": 1,
-      "tipo": "album",
-      "texto": "Prepararte para un apagón empieza por saber qué necesitas mantener funcionando.\n\nPiensa en los equipos que son importantes para tu hogar y conoce cómo Anker SOLIX E10 puede formar parte de tu plan.\n\n#AnkerSOLIX  #AnkerSOLIXE10  #EnergíaDeRespaldo  #puertorico"
-    },
-    {
-      "red": "Instagram",
-      "fecha": "2026-11-20",
-      "hora": "19:00",
-      "alcance": 92,
-      "interacciones": 9,
-      "tipo": "CAROUSEL_ALBUM",
-      "texto": "¿Qué te gustaría mantener encendido en casa?\n\nEmpieza por tus prioridades y conoce Anker SOLIX E10 como opción de respaldo para tu hogar.\n\n#ankersolix  #ankersolixe10  #energiaderespaldo  #puertorico"
-    },
     {
       "red": "Facebook",
       "fecha": "2026-11-25",
@@ -94,8 +76,8 @@
       "red": "Instagram",
       "fecha": "2026-12-02",
       "hora": "19:01",
-      "alcance": 59,
-      "interacciones": 5,
+      "alcance": 60,
+      "interacciones": 6,
       "tipo": "VIDEO",
       "texto": "¿Hay luz allá? Titi ya tiene un plan.\n\nConoce Anker SOLIX E10, respaldo para tu hogar. Etiqueta a Titi que siempre reúne a la familia.\n\n#ankersolix  #ankersolixpr"
     }
